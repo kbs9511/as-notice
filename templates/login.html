@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>로그인</title>
+<style>
+body {
+    font-family: sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#eef3f8;
+}
+.box {
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    width:300px;
+}
+input, button {
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+}
+button {
+    background:#2c7be5;
+    color:white;
+    border:none;
+}
+</style>
+</head>
+<body>
+<div class="box">
+    <h2>AS 공문 시스템</h2>
+    <form method="post" action="/login">
+        <input type="password" name="password" placeholder="비밀번호 입력" required>
+        <button type="submit">로그인</button>
+    </form>
+    <p style="margin-top:10px;">비밀번호를 입력하세요</p>
+</div>
+</body>
+</html>
